@@ -1,16 +1,19 @@
-## Hi there 👋
+# YAMADA
 
-<!--
-**yamada2233/yamada2233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### I build tools for people who build things.
 
-Here are some ideas to get you started:
+Open-source developer tools. Small surface area. Serious engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+MINDSET   understand the system
+METHOD    reduce the moving parts
+OUTPUT    tools that earn their place
+```
+
+I’m building in public. The best work will live in the repositories below.
+
+---
+
+> **Less noise. More signal. Better tools.**
+
+[GitHub](https://github.com/yamada2233)
